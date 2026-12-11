@@ -3268,6 +3268,24 @@ export const workers = [
         country: "Nigeria",
         image: "images/ms5.webp"
     },
+    {
+        id: "MS6",
+        name: "Isaac Anthony",
+        profession: "Ironbender",
+        company: "Mauphih Services Ltd",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: ""
+    },
+    {
+        id: "MS7",
+        name: "Joseph Gbakoroun",
+        profession: "Ironbender",
+        company: "Mauphih Services Ltd",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: ""
+    },
     // Pemyglo Workers
     {
         id: "PEM1",
