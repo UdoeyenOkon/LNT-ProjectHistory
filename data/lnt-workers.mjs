@@ -28,12 +28,21 @@ export const workers = [
     },
     {
         id: "AOA1",
-        name: "Austin Onaro",
-        profession: "Quantity Surveyor",
-        company: "AOA Limited",
+        name: "Austin Nduka Onaro",
+        profession: "Principal Quantity Surveyor",
+        company: "Austin Onaro Associates Ltd",
         responsibility: "Consultant",
         country: "Nigeria",
         image: "images/aoa1.webp"
+    },
+    {
+        id: "AOA2",
+        name: "Shittu A. Anthony",
+        profession: "Practice Lead (Quantity Surveyor)",
+        company: "Austin Onaro Associates Ltd",
+        responsibility: "Consultant",
+        country: "Nigeria",
+        image: "images/aoa2.webp"
     },
     {
         id: "JB1",
@@ -240,7 +249,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb23.webp"
     },
     {
         id: "JB24",
@@ -294,7 +303,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb30.webp"
     },
     {
         id: "JB30",
@@ -375,7 +384,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb38.webp"
     },
     {
         id: "JB39",
@@ -744,7 +753,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb79.webp"
     },
     {
         id: "JB80",
@@ -1257,7 +1266,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb136.webp"
     },
     {
         id: "JB137",
@@ -1392,7 +1401,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb151.webp"
     },
     {
         id: "JB152",
@@ -1437,7 +1446,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb156.webp"
     },
     {
         id: "JB157",
@@ -1545,7 +1554,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb168.webp"
     },
     {
         id: "JB169",
@@ -1581,7 +1590,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb172.webp"
     },
     {
         id: "JB173",
@@ -1779,7 +1788,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb194.webp"
     },
     {
         id: "JB195",
@@ -1788,7 +1797,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb195.webp"
     },
     {
         id: "JB196",
@@ -1797,7 +1806,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb196.webp"
     },
     {
         id: "JB197",
@@ -1806,7 +1815,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb197.webp"
     },
     {
         id: "JB198",
@@ -1842,7 +1851,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb201.webp"
     },
     {
         id: "JB202",
@@ -1851,7 +1860,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb202.webp"
     },
     {
         id: "JB203",
@@ -1878,7 +1887,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb205.webp"
     },
     {
         id: "JB206",
@@ -1887,7 +1896,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb206.webp"
     },
     {
         id: "JB207",
@@ -1896,16 +1905,16 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb207.webp"
     },
     {
         id: "JB208",
-        name: "Demion Chdi Abiazem",
+        name: "Demion Chidi Abiazem",
         profession: "Mason",
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb208.webp"
     },
     {
         id: "JB209",
@@ -1914,7 +1923,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb209.webp"
     },
     {
         id: "JB210",
@@ -1923,7 +1932,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb210.webp"
     },
     {
         id: "JB211",
@@ -1932,7 +1941,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb211.webp"
     },
     {
         id: "JB212",
@@ -1941,7 +1950,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb212.webp"
     },
     {
         id: "JB213",
@@ -1950,7 +1959,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb213.webp"
     },
     {
         id: "JB214",
@@ -1959,7 +1968,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb214.webp"
     },
     {
         id: "JB215",
@@ -1968,7 +1977,7 @@ export const workers = [
         company: "Julius Berger",
         responsibility: "Contractor",
         country: "Nigeria",
-        image: ""
+        image: "images/jb215.webp"
     },
     {
         id: "JB216",
@@ -2819,6 +2828,24 @@ export const workers = [
         country: "Nigeria",
         image: "images/et93.webp"
     },
+    {
+        id: "ET94",
+        name: "Oba Tunde",
+        profession: "Driver",
+        company: "ETCO",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: "images/et94.webp"
+    },
+    {
+        id: "ET95",
+        name: "Jacob Michael",
+        profession: "Plumber",
+        company: "ETCO",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: "images/et93.webp"
+    },
     // Khan City Workers
     {
         id: "KC1",
@@ -2836,7 +2863,7 @@ export const workers = [
         company: "Khan City",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/kc2.webp"
     },
     {
         id: "KC3",
@@ -2870,7 +2897,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc6.webp"
     },
     {
         id: "KC7",
@@ -2878,7 +2906,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc7.webp"
     },
     {
         id: "KC8",
@@ -2886,7 +2915,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc8.webp"
     },
     {
         id: "KC9",
@@ -2894,7 +2924,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc9.webp"
     },
     {
         id: "KC10",
@@ -2902,7 +2933,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc10.webp"
     },
     {
         id: "KC11",
@@ -2910,7 +2942,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc11.webp"
     },
     {
         id: "KC12",
@@ -2936,7 +2969,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc14.webp"
     },
     {
         id: "KC15",
@@ -2953,7 +2987,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc16.webp"
     },
     {
         id: "KC17",
@@ -2961,15 +2996,17 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc17.webp"
     },
     {
         id: "KC18",
-        name: "Ogeowu Ugochukwu",
+        name: "Egeowu Ugochukwu",
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc18.webp"
     },
     {
         id: "KC19",
@@ -2977,7 +3014,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc19.webp"
     },
     {
         id: "KC20",
@@ -3001,7 +3039,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc22.webp"
     },
     {
         id: "KC23",
@@ -3009,7 +3048,8 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc23.webp"
     },
     {
         id: "KC24",
@@ -3017,10 +3057,11 @@ export const workers = [
         profession: "Scaffolder",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc24.webp"
     },
     {
-        id: "KC25",
+        id: "KC25a",
         name: "Salauden Sadiq",
         profession: "Scaffolder",
         company: "Khan City",
@@ -3057,7 +3098,8 @@ export const workers = [
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc28.webp"
     },
     {
         id: "KC29",
@@ -3065,7 +3107,8 @@ export const workers = [
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc29.webp"
     },
     {
         id: "KC30",
@@ -3097,7 +3140,8 @@ export const workers = [
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc33.webp"
     },
     {
         id: "KC34",
@@ -3105,7 +3149,8 @@ export const workers = [
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc34.webp"
     },
     {
         id: "KC35",
@@ -3113,15 +3158,17 @@ export const workers = [
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc35.webp"
     },
     {
-        id: "K36C",
+        id: "KC36",
         name: "Sonnen Peter",
         profession: "Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc36.webp"
     },
     {
         id: "KC37",
@@ -3133,11 +3180,12 @@ export const workers = [
     },
     {
         id: "KC38",
-        name: "Ann Aondokula",
+        name: "Aan Aondokula",
         profession: "Helper Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc38.webp"
     },
     {
         id: "KC39",
@@ -3145,7 +3193,7 @@ export const workers = [
         profession: "Helper Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
     },
     {
         id: "KC40",
@@ -3153,7 +3201,8 @@ export const workers = [
         profession: "Helper Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc40.webp"
     },
     {
         id: "KC41",
@@ -3161,7 +3210,8 @@ export const workers = [
         profession: "Helper Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc41.webp"
     },
     {
         id: "KC42",
@@ -3169,7 +3219,8 @@ export const workers = [
         profession: "Helper Mason",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc42.webp"
     },
     {
         id: "KC43",
@@ -3180,28 +3231,13 @@ export const workers = [
         country: "Nigeria"
     },
     {
-        id: "KC44",
-        name: "Sholanke Ganiyu",
-        profession: "Scaffolder",
-        company: "Khan City",
-        responsibility: "Sub-constractors",
-        country: "Nigeria"
-    },
-    {
-        id: "KC45",
-        name: "Williams Okoi",
-        profession: "Scaffolder",
-        company: "Khan City",
-        responsibility: "Sub-constractors",
-        country: "Nigeria"
-    },
-    {
         id: "KC46",
         name: "Samuel Adebayo",
         profession: "Plumber",
         company: "Khan City",
         responsibility: "Sub-constractors",
-        country: "Nigeria"
+        country: "Nigeria",
+        image: "images/kc46.webp"
     },
     {
         id: "KC47",
@@ -3234,6 +3270,33 @@ export const workers = [
         company: "Khan City",
         responsibility: "Sub-constractors",
         country: "Nigeria"
+    },
+    {
+        id: "KC51",
+        name: "Hammed Quadri",
+        profession: "Mason",
+        company: "Khan City",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: "images/kc51.webp"
+    },
+    {
+        id: "KC52",
+        name: "Oyewole Daniel",
+        profession: "Scaffolder",
+        company: "Khan City",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: "images/kc52.webp"
+    },
+    {
+        id: "KC53",
+        name: "Paul Saho",
+        profession: "Mason",
+        company: "Khan City",
+        responsibility: "Sub-constractors",
+        country: "Nigeria",
+        image: "images/kc53.webp"
     },
 
 
@@ -3363,7 +3426,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h1.webp"
     },
     {
         id: "H2",
@@ -3372,7 +3435,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h2.webp"
     },
     {
         id: "H3",
@@ -3381,7 +3444,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h3.webp"
     },
     {
         id: "H4",
@@ -3390,7 +3453,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h4.webp"
     },
     {
         id: "H5",
@@ -3399,7 +3462,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h5.webp"
     },
     {
         id: "H6",
@@ -3408,7 +3471,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h6.webp"
     },
     {
         id: "H7",
@@ -3417,7 +3480,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h7.webp"
     },
     {
         id: "H8",
@@ -3426,7 +3489,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h8.webp"
     },
     {
         id: "H9",
@@ -3435,7 +3498,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h9.webp"
     },
     {
         id: "H10",
@@ -3444,7 +3507,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h10.webp"
     },
     {
         id: "H11",
@@ -3453,7 +3516,7 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h11.webp"
     },
     {
         id: "H12",
@@ -3462,6 +3525,69 @@ export const workers = [
         company: "Halogen",
         responsibility: "Sub-constractors",
         country: "Nigeria",
-        image: ""
+        image: "images/h12.webp"
+    },
+    {
+        id: "koa1",
+        name: "Onwuama James Ezechi",
+        profession: "Project Director",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa1.webp"
+    },
+    {
+        id: "koa2",
+        name: "Chiedozie Ugochukwu Ejim",
+        profession: "Project Manager/Mechanical Engineering Lead",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa2.webp"
+    },
+    {
+        id: "koa3",
+        name: "Emmanuel Onwuesziemuzonanjo Madu",
+        profession: "Electrical Engineering Lead",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa3.webp"
+    },
+    {
+        id: "koa4",
+        name: "Tobenna Izuchukwu Nwanna",
+        profession: "Electrical Engineer",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa4.webp"
+    },
+    {
+        id: "koa5",
+        name: "Paul Omoikhudu Adams",
+        profession: "Electrical Engineer",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa5.webp"
+    },
+    {
+        id: "koa6",
+        name: "Yussuff Olamide Ibrahim",
+        profession: "Mechanical Engineer",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa6.webp"
+    },
+    {
+        id: "koa7",
+        name: "Oluwalana Joshua Oluwamayomiposi",
+        profession: "Engineering Intern(Mechanical)",
+        company: "ARUP-KOA",
+        responsibility: "MEP Services Consultant",
+        country: "Nigeria",
+        image: "images/koa7.webp"
     }
 ];  
